@@ -4,9 +4,12 @@ Welcome to the git_HandsOn wiki!
 ## Make a new branch called fix and move to it.
 
 To create a new branch 
+
 ``
+CODE
+``
+
 To move to the branch fix
-``
 
 ## Fix the seqClass.py script so that it is able to classify correctly any RNA or DNA sequence.
 
