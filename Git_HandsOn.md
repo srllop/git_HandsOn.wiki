@@ -1,6 +1,6 @@
 Welcome to the git_HandsOn wiki!
 
-# Exercise 1 
+# Exercise  
 ## 1 Make a new branch called fix and move to it.
 
 To create a new branch 
