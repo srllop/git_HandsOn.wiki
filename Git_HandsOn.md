@@ -31,11 +31,14 @@ Then we merge the branch fix to it.
 
 To add the message commenting the changes we use 
 
+`git add seqClass.py`
+
 `git commit -m ' merge fix upload'`
 
 ## 5 Stage and commit the changes on master in your local repository.
 
-`CODE`
+`git status`
+
 
 ## 6 Push your commits on master to your GitHub repository.
 
